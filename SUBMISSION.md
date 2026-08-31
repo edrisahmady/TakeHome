@@ -14,11 +14,11 @@ Deployed URL, repo, and demo video.
 
 One row per role. "What to try" should tell a reviewer what to click to see this role's experience.
 
-| Role | Email | Password | What to try while logged in as this user |
-| ---- | ----- | -------- | ---------------------------------------- |
-|      |       |          |                                          |
-|      |       |          |                                          |
-|      |       |          |                                          |
+| Role      | Email | Password | What to try while logged in as this user |
+| --------- | ----- | -------- | ---------------------------------------- |
+| Admin     |       |          |                                          |
+| Team-lead |       |          |                                          |
+|           |       |          |                                          |
 
 ## 3. Requirement map
 
@@ -26,8 +26,8 @@ One row per requirement as you understood them from the brief. Your enumeration 
 
 | Scenario requirement | Where it's addressed (route / file / dashboard surface) | Notes on your interpretation |
 | -------------------- | ------------------------------------------------------- | ---------------------------- |
-|                      |                                                          |                              |
-|                      |                                                          |                              |
+|                      |                                                         |                              |
+|                      |                                                         |                              |
 
 ## 4. Decision log
 
