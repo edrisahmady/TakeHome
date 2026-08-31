@@ -6,9 +6,9 @@ Fill in every section and commit this file to your repo. Reviewers work from thi
 
 Deployed URL, repo, and demo video.
 
-- **Deployed app**:
-- **Repo**:
-- **Video**:
+- **Deployed app**:https://take-home-nine-kappa.vercel.app/
+- **Repo**:https://github.com/edrisahmady/TakeHome.git
+- **Video**:attached to email
 
 ## 2. Test credentials
 
