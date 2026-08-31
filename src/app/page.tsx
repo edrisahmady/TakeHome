@@ -1,12 +1,25 @@
 import NextLink from "next/link";
 import { withAuth } from "@workos-inc/authkit-nextjs";
-import { Button, Flex, Heading, Text } from "@radix-ui/themes";
+import { Button, Callout, Flex, Heading, Text } from "@radix-ui/themes";
 import { SignInButton } from "./components/sign-in-button";
 
-export default async function HomePage() {
+export default async function HomePage({
+  searchParams,
+}: {
+  searchParams: Promise<{ expired?: string }>;
+}) {
   const { user } = await withAuth();
+  const { expired } = await searchParams;
+
   return (
     <Flex direction="column" align="center" gap="2">
+      {expired === "1" && (
+        <Callout.Root color="amber" size="2" mb="4">
+          <Callout.Text>
+            Your session has expired. Please sign in again.
+          </Callout.Text>
+        </Callout.Root>
+      )}
       {user ? (
         <>
           <Heading size="8">
