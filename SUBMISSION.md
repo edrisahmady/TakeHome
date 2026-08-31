@@ -8,7 +8,7 @@ Deployed URL, repo, and demo video.
 
 - **Deployed app**:https://take-home-nine-kappa.vercel.app/
 - **Repo**:https://github.com/edrisahmady/TakeHome.git
-- **Video**:attached to email
+- **Video**:https://drive.google.com/file/d/1f1RGG_TPukCYiwZQJIjdb-0AJVeRxL1P/view?usp=sharing
 
 ## 2. Test credentials
 
